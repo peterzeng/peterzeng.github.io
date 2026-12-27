@@ -3,86 +3,197 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Peter Zeng</title>
-    <meta name="description" content="Personal website of Peter Zeng, PhD student. Research interests, publications, and contact information." />
-    <meta property="og:title" content="Peter Zeng" />
-    <meta property="og:description" content="Personal website of Peter Zeng, PhD student. Research interests, publications, and contact information." />
+    <title>Peter Zeng — AI/ML Researcher &amp; Ph.D. Candidate</title>
+    <meta
+      name="description"
+      content="Peter Zeng — Ph.D. Candidate in Computer Science at Stony Brook University (Expected May 2027). AI/ML researcher focusing on LLMs, vision-language models, multi-turn AI agents, grounding, and interpretable models. Former AWS SWE and Adobe Applied Scientist Intern."
+    />
+    <meta property="og:title" content="Peter Zeng — AI/ML Researcher &amp; Ph.D. Candidate" />
+    <meta
+      property="og:description"
+      content="Ph.D. Candidate in Computer Science at Stony Brook University. Research on LLMs, vision-language models, AI agent evaluation, and interpretable models."
+    />
     <meta property="og:type" content="website" />
     <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23000'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='56' fill='%23fff'%3EPZ%3C/text%3E%3C/svg%3E" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2316181d'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='Georgia,serif' font-size='52' fill='%23fff'%3EPZ%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container">
-            <div class="header-content">
-                <img src="./peter-zeng.png" alt="A picture of Peter Zeng" class="profile-pic">
-                <div>
-                   <h1 class="site-title">Peter Zeng</h1>
-                   <p class="site-tagline">PhD Candidate in Computer Science at Stony Brook University
-                    <br>Stony Brook, New York</p>
-                   <div class="header-links">
-                     <a href="https://github.com/peterzeng" target="_blank" rel="noopener">GitHub</a>
-                     <span aria-hidden="true">·</span>
-                     <a href="https://www.linkedin.com/in/peter-zeng/" target="_blank" rel="noopener">LinkedIn</a>
-                     <span aria-hidden="true">·</span>
-                     <a href="https://scholar.google.com/citations?user=RRgyV58AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-                     <span aria-hidden="true">·</span>
-                     <a href="./CV.pdf" target="_blank" rel="noopener">CV</a>
-                   </div>
-                </div>
-        </div>
-        <nav class="site-nav">
+    <div class="top-nav">
+      <div class="container top-nav-inner">
+        <a href="./index.html" class="nav-brand">Peter Zeng</a>
+        <nav class="site-nav" aria-label="Primary navigation">
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#updates">Updates</a>
           <a href="#publications">Publications</a>
           <a href="./photography.html">Photography</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container">
+        <div class="header-content">
+          <img
+            src="./peter-zeng.png"
+            alt="Portrait of Peter Zeng"
+            class="profile-pic"
+            width="152"
+            height="152"
+          />
+          <div class="header-text">
+            <h1 class="site-title">Peter Zeng</h1>
+            <p class="site-tagline">
+              Ph.D. Candidate in Computer Science · Stony Brook University
+            </p>
+            <p class="site-meta">
+              Expected May 2027 · NSF BIAS-NRT Fellow · Stony Brook, NY
+            </p>
+            <div class="header-links">
+              <a
+                id="link-resume"
+                class="chip-link chip-link--primary"
+                href="./resume.pdf"
+                target="_blank"
+                rel="noopener"
+                >Resume</a
+              >
+              <a
+                id="link-cv"
+                class="chip-link"
+                href="./CV.pdf"
+                target="_blank"
+                rel="noopener"
+                >Academic CV</a
+              >
+              <a
+                id="link-scholar"
+                class="chip-link"
+                href="https://scholar.google.com/citations?user=RRgyV58AAAAJ&amp;hl=en"
+                target="_blank"
+                rel="noopener"
+                >Google Scholar</a
+              >
+              <a
+                id="link-github"
+                class="chip-link"
+                href="https://github.com/peterzeng"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+              <a
+                id="link-linkedin"
+                class="chip-link"
+                href="https://www.linkedin.com/in/peter-zeng/"
+                target="_blank"
+                rel="noopener"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
     </header>
 
     <main class="container">
       <section id="about" class="section">
-        <h2>About me</h2>
+        <h2>About</h2>
         <p>
-          I'm a PhD candidate in Computer Science at Stony Brook University, advised by <a href="https://owenrambow.com/" target="_blank" rel="noopener">Dr. Owen Rambow</a>.
+          I'm a Ph.D. candidate in Computer Science at Stony Brook University (expected May 2027), advised by
+          <a href="https://owenrambow.com/" target="_blank" rel="noopener">Dr. Owen Rambow</a>, and an
+          <a href="https://www.stonybrook.edu/commcms/bias-nrt/" target="_blank" rel="noopener">NSF BIAS-NRT Fellow</a>.
+          Previously, I interned as an Applied Scientist on <strong>Adobe's Experience Platform Agent Orchestrator</strong>
+          team and worked full-time as a Software Engineer on <strong>Amazon Web Services (ECS)</strong>.
         </p>
         <p>
-          My research centers on <strong>multimodal grounding and human-AI communication</strong> — investigating how Vision-Language Models (LVLMs) ground language to vision and coordinate with human partners, with a focus on where model behavior diverges from human pragmatic inference in interactive settings. More broadly, I'm interested in <strong>machine theory of mind</strong>: assessing the ability of LLMs to model belief states and track recursive mental states. I'm also interested in <strong>AI interpretability</strong>, developing hybrid architectures that combine neural network performance with feature-level explainability.
+          My research focuses on <strong>evaluating and improving how LLMs, vision-language models (VLMs), and multi-turn AI agents</strong>
+          communicate and ground with people—spanning pragmatic inference, interactive referential grounding,
+          simulation-based agent testing, and theory of mind. I also build <strong>faithfully interpretable hybrid models</strong>
+          that combine neural performance with transparent, feature-level explanations.
         </p>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>Experience</h2>
+        <div class="exp-list">
+          <article class="exp-item">
+            <div class="exp-header">
+              <h3 class="exp-role">Applied Scientist Intern</h3>
+              <span class="exp-date">Jun 2026 – Sep 2026</span>
+            </div>
+            <p class="exp-org">Adobe, Experience Platform Agent Orchestrator · San Jose, CA</p>
+            <ul class="exp-bullets">
+              <li>Developed conversation-trajectory simulations of multi-turn user–agent interactions to evaluate new Agent Orchestrator features, such as long-horizon memory.</li>
+              <li>Used simulations to compare memory designs on response quality and task continuity across turns, and to surface and reproduce bugs before release.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-header">
+              <h3 class="exp-role">Graduate Researcher</h3>
+              <span class="exp-date">Aug 2023 – Present</span>
+            </div>
+            <p class="exp-org">Stony Brook University (IARPA HIATUS; NSF BIAS-NRT) · Stony Brook, NY</p>
+            <ul class="exp-bullets">
+              <li>Designed human–human and human–VLM referential communication experiments showing that models do not adapt to partner feedback as humans do (ACL 2026) and only produce efficient referring expressions when explicitly instructed (EMNLP 2026).</li>
+              <li>Developing open-model baselines, human-likeness metrics, and fine-tuning pipelines to improve referential grounding in interactive AI communication (ongoing).</li>
+              <li>Built Residualized Similarity, a hybrid model matching state-of-the-art authorship-verification accuracy across four datasets while remaining faithfully interpretable (Findings of EMNLP 2025).</li>
+              <li>Collaborated with an innocence organization to define user needs and iteratively design prompts for a secure legal LLM (CoCounsel) supporting case intake.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-header">
+              <h3 class="exp-role">Software Engineer</h3>
+              <span class="exp-date">Jun 2022 – Aug 2023</span>
+            </div>
+            <p class="exp-org">Amazon Web Services, Elastic Container Service · New York, NY</p>
+            <ul class="exp-bullets">
+              <li>Maintained control-plane infrastructure for Amazon ECS, supporting 2 million customer deployments per day across global regions.</li>
+              <li>Designed and implemented alarm-based automatic rollback driven by real-time service telemetry, and served on-call for a Tier-1 AWS service.</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <section id="updates" class="section">
         <h2>Updates</h2>
         <ul class="updates">
           <li>
-            <span class="update-date">August 2026</span>
-            <span class="update-text">My paper <strong>Implicit vs. Explicit Prompting Strategies for LVLMs in Referential Communication</strong> was accepted to EMNLP 2026 Main!</span>
+            <span class="update-date">Aug 2026</span>
+            <span class="update-text">Paper <strong>Implicit vs. Explicit Prompting Strategies for LVLMs in Referential Communication</strong> accepted to EMNLP 2026 Main.</span>
           </li>
           <li>
-            <span class="update-date">June 2026</span>
-            <span class="update-text">Started my internship at <strong>Adobe</strong> working on Agent Eval.</span>
+            <span class="update-date">Jun 2026</span>
+            <span class="update-text">Joined <strong>Adobe</strong> as an Applied Scientist Intern on the Experience Platform Agent Orchestrator team, working on simulation-based agent evaluation.</span>
           </li>
           <li>
-            <span class="update-date">April 2026</span>
-            <span class="update-text">My paper <strong>LVLMs and Humans Ground Differently in Referential Communication</strong> was accepted to ACL 2026 Main!</span>
+            <span class="update-date">Apr 2026</span>
+            <span class="update-text">Paper <strong>LVLMs and Humans Ground Differently in Referential Communication</strong> accepted to ACL 2026 Main.</span>
           </li>
           <li>
-            <span class="update-date">December 2025</span>
-            <span class="update-text">Accepted an internship offer at <strong>Adobe</strong> on the AEP Agent Orchestrator team for Summer 2026.</span>
+            <span class="update-date">Sep 2025</span>
+            <span class="update-text">Paper <strong>Residualized Similarity for Faithfully Explainable Authorship Verification</strong> accepted to Findings of EMNLP 2025.</span>
           </li>
           <li>
-            <span class="update-date">September 2025</span>
-            <span class="update-text">My paper <strong>Residualized Similarity for Faithfully Explainable Authorship Attribution</strong> got accepted to EMNLP 2025 Findings!</span>
+            <span class="update-date">Jun 2025</span>
+            <span class="update-text">Awarded an <a href="https://www.stonybrook.edu/commcms/bias-nrt/" target="_blank" rel="noopener">NSF BIAS-NRT</a> Fellowship at Stony Brook University.</span>
           </li>
           <li>
-            <span class="update-date">August 2025</span>
-            <span class="update-text">Became an <a href="https://www.stonybrook.edu/commcms/bias-nrt/_ProgramElements/index.php" target="_blank" rel="noopener">NSF BIAS-NRT</a> fellow.</span>
-          </li>
-          <li>
-            <span class="update-date">August 2023</span>
-            <span class="update-text">Started my PhD at Stony Brook University, funded by the <a href="https://www.iarpa.gov/research-programs/hiatus" target="_blank" rel="noopener">IARPA HIATUS</a> program.</span>
+            <span class="update-date">Aug 2023</span>
+            <span class="update-text">Started my Ph.D. in Computer Science at Stony Brook University, funded by the <a href="https://www.iarpa.gov/research-programs/hiatus" target="_blank" rel="noopener">IARPA HIATUS</a> program.</span>
           </li>
         </ul>
       </section>
@@ -90,66 +201,125 @@
       <section id="publications" class="section">
         <h2>Publications</h2>
         <ol class="pubs">
-          <li>
-            <span class="pub-title"><a href="https://arxiv.org/abs/2606.17372" target="_blank" rel="noopener">Implicit vs. Explicit Prompting Strategies for LVLMs in Referential Communication</a></span><br />
-            <span class="pub-authors"><strong>P. Zeng</strong>, A. Paige, W. Li, S. Brennan, O. Rambow, C. Jones</span><br />
-            <span class="pub-venue">EMNLP 2026 (Main)</span>
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://arxiv.org/abs/2606.17372" target="_blank" rel="noopener">Implicit vs. Explicit Prompting Strategies for LVLMs in Referential Communication</a>
+              </span>
+              <span class="pub-venue">EMNLP 2026</span>
+            </div>
+            <div class="pub-authors">
+              <strong>Peter Zeng</strong>, Amie J. Paige, Weiling Li, Susan E. Brennan, Owen Rambow, Cameron R. Jones
+            </div>
+            <div class="pub-note">
+              LVLMs produce efficient referring expressions when told to, but unlike humans do not infer that need from context.
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://aclanthology.org/2026.acl-long.410/" target="_blank" rel="noopener">LVLMs and Humans Ground Differently in Referential Communication</a></span><br />
-            <span class="pub-authors"><strong>P. Zeng</strong>, W. Li, A. Paige, Z. Wang, P. Kaliosis, D. Samaras, G. Zelinsky, S. Brennan, O. Rambow</span><br />
-            <span class="pub-venue">ACL 2026 (Main)</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://aclanthology.org/2026.acl-long.410/" target="_blank" rel="noopener">LVLMs and Humans Ground Differently in Referential Communication</a>
+              </span>
+              <span class="pub-venue">ACL 2026</span>
+            </div>
+            <div class="pub-authors">
+              <strong>Peter Zeng</strong>, Weiling Li, Amie J. Paige, Zhengxiang Wang, Panagiotis Kaliosis, Dimitris Samaras, Gregory Zelinsky, Susan E. Brennan, Owen Rambow
+            </div>
+            <div class="pub-note">
+              Human–human vs. human–VLM referential communication: models do not adapt to partner feedback the way humans do.
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://aclanthology.org/2025.findings-emnlp.856/" target="_blank" rel="noopener">Residualized Similarity for Interpretability in Authorship Verification</a></span><br />
-            <span class="pub-authors"><strong>P. Zeng</strong>, P. Alipoormolabashi, J. Mun, G. Dey, N. Soni, N. Balasubramanian, O. Rambow, H. Schwartz</span><br />
-            <span class="pub-venue">EMNLP 2025 (Findings)</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://aclanthology.org/2025.findings-emnlp.856/" target="_blank" rel="noopener">Residualized Similarity for Faithfully Explainable Authorship Verification</a>
+              </span>
+              <span class="pub-venue">Findings of EMNLP 2025</span>
+            </div>
+            <div class="pub-authors">
+              <strong>Peter Zeng</strong>, Pegah Alipoormolabashi, Jihu Mun, Gourab Dey, Nikita Soni, Niranjan Balasubramanian, Owen Rambow, H. Andrew Schwartz
+            </div>
+            <div class="pub-note">
+              A neural model predicts the residual error of an interpretable system, matching state-of-the-art accuracy while remaining faithfully explainable.
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://aclanthology.org/2025.findings-naacl.92/" target="_blank" rel="noopener">Synthetic Audio Helps for Cognitive State Tasks</a></span><br />
-            <span class="pub-authors">A. Soubki*, J. Murzaku*, <strong>P. Zeng</strong>, O. Rambow</span><br />
-            <span class="pub-venue">NAACL 2025 (Findings)</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://aclanthology.org/2025.findings-naacl.92/" target="_blank" rel="noopener">Synthetic Audio Helps for Cognitive State Tasks</a>
+              </span>
+              <span class="pub-venue">Findings of NAACL 2025</span>
+            </div>
+            <div class="pub-authors">
+              Adil Soubki*, John Murzaku*, <strong>Peter Zeng</strong>, Owen Rambow
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://arxiv.org/abs/2406.12131" target="_blank" rel="noopener">Gram2Vec: An Interpretable Document Vectorizer</a></span><br />
-            <span class="pub-authors"><strong>P. Zeng</strong>, H. Stortz, E. Sclafani, A. Shabaeva, M. E. Garza, D. Greeson, O. Rambow</span><br />
-            <span class="pub-venue">Arxiv 2025</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://aclanthology.org/2024.findings-acl.880/" target="_blank" rel="noopener">Views Are My Own, But Also Yours: Benchmarking Theory of Mind Using Common Ground</a>
+              </span>
+              <span class="pub-venue">Findings of ACL 2024</span>
+            </div>
+            <div class="pub-authors">
+              Adil Soubki, John Murzaku, Arash Yousefi Jordehi, <strong>Peter Zeng</strong>, Magdalena Markowska, Seyed Abolghasem Mirroshandel, Owen Rambow
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://aclanthology.org/2024.findings-acl.880/" target="_blank" rel="noopener">Views Are My Own, but Also Yours: Benchmarking Theory of Mind Using Common Ground</a></span><br />
-            <span class="pub-authors">A. Soubki, J. Murzaku, A. Y. Jordehi, <strong>P. Zeng</strong>, M. Markowska, S. A. Mirroshandel, O. Rambow</span><br />
-            <span class="pub-venue">ACL 2024 (Findings)</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://arxiv.org/abs/2406.12131" target="_blank" rel="noopener">Gram2Vec: An Interpretable Document Vectorizer</a>
+              </span>
+              <span class="pub-venue">arXiv 2024</span>
+            </div>
+            <div class="pub-authors">
+              <strong>Peter Zeng</strong>, Hannah Stortz, Eric Sclafani, Alina Shabaeva, Maria Elizabeth Garza, Daniel Greeson, Owen Rambow
+            </div>
           </li>
-          <li>
-            <span class="pub-title"><a href="https://aclanthology.org/2022.coling-1.66/" target="_blank" rel="noopener">Re-Examining Factbank: Predicting the Author's Presentation of Factuality</a></span><br />
-            <span class="pub-authors">J. Murzaku, <strong>P. Zeng</strong>, M. Markowska, O. Rambow</span><br />
-            <span class="pub-venue">COLING 2022</span>
+
+          <li class="pub-item">
+            <div class="pub-top">
+              <span class="pub-title">
+                <a href="https://aclanthology.org/2022.coling-1.66/" target="_blank" rel="noopener">Re-Examining FactBank: Predicting the Author's Presentation of Factuality</a>
+              </span>
+              <span class="pub-venue">COLING 2022</span>
+            </div>
+            <div class="pub-authors">
+              John Murzaku, <strong>Peter Zeng</strong>, Magdalena Markowska, Owen Rambow
+            </div>
           </li>
         </ol>
-        <!-- <p class="hint">Complete list on
-          <a href="https://scholar.google.com/citations?user=RRgyV58AAAAJ&hl=en" id="scholar-link" target="_blank" rel="noopener">Google Scholar</a>.
-        </p> -->
+        <p class="pub-footnote">
+          Full publication list on
+          <a href="https://scholar.google.com/citations?user=RRgyV58AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+          Service: Reviewer for ACL Rolling Review (ARR) and NeurIPS 2026 Evaluations &amp; Datasets Track.
+        </p>
       </section>
 
       <section id="contact" class="section">
         <h2>Contact</h2>
-        <ul class="contact">
-          <li>
-            <strong>Email</strong>:
-            <span class="email">pezeng &lt;at&gt; cs.stonybrook &lt;dot&gt; edu</span>
-          </li>
-          <li>
-            <strong>Location</strong>: Stony Brook, New York
-          </li>
-        </ul>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-label">Email</span>
+            <span class="contact-value email">pezeng &lt;at&gt; cs.stonybrook &lt;dot&gt; edu</span>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Stony Brook, New York</span>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <small>
-          © <span id="year"></span> Peter Zeng. Built with a tiny amount of HTML/CSS</a>.
-        </small>
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Peter Zeng</small>
+        <small>Built with plain HTML &amp; CSS</small>
       </div>
     </footer>
 
@@ -157,6 +327,4 @@
       document.getElementById('year').textContent = new Date().getFullYear();
     </script>
   </body>
-  </html>
-
-
+</html>
